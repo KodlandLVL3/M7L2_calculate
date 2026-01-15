@@ -4,11 +4,17 @@ from calculate.calculator_program import calculate
 def test_calculate_addition():
     assert calculate(1, 1, '+') == 2
 
-def test_calculate_division():
-    assert calculate(8, 2, '/') == 4
+def test_calculate_minus():
+    assert calculate(10, 3, '-') == 7
 
 def test_calculate_unknown_operation():
     assert calculate(5, 5, 'unknown') == "Неизвестная операция."
+
+def test_calculate_multiply():
+    assert calculate(4, 5, '*') == 20
+
+def test_calculate_division():
+    assert calculate(10, 0, '/') == "Ошибка: Деление на ноль."
 
 '''
 Задача. В настоящий момент реализовано три unit-теста
